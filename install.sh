@@ -77,12 +77,12 @@ fi
 # --- Install mdsql ---
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
+echo "Installing mdsql..."
+pipx install --force "${SCRIPT_DIR}"
+
 if [[ -n "$EXTRAS" ]]; then
-    echo "Installing mdsql with extras: $EXTRAS"
-    pipx install --force "${SCRIPT_DIR}[${EXTRAS}]"
-else
-    echo "Installing mdsql..."
-    pipx install --force "${SCRIPT_DIR}"
+    echo "Injecting extras: $EXTRAS"
+    pipx runpip mdsql install "${SCRIPT_DIR}[${EXTRAS}]"
 fi
 
 echo ""
