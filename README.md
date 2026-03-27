@@ -1,6 +1,12 @@
 # mdsql
 
-A CLI tool that executes SQL code blocks in markdown files and inlines results as markdown tables. Re-running updates results in place.
+A CLI tool that executes SQL code blocks in Markdown files and inlines results as Markdown tables. Re-running updates results in place.
+
+### Why?
+
+Sharing SQL query results with colleagues for reporting or debugging usually means running queries one by one and wrestling with clunky UIs to copy-paste results. mdsql lets you write queries and prose in a single Markdown file, execute them all at once, and share the file — queries, context, and results together.
+
+It also pairs well with AI assistants: have the AI generate a notebook of diagnostic queries, run it yourself against the database (without granting direct access), and hand the results back for analysis — all in one file.
 
 ## Installation
 
